@@ -1,0 +1,50 @@
+# .gitignore
+
+# Compiled class files
+*.class
+target/
+
+# Log files
+*.log
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Application properties with sensitive data
+application-local.properties
+
+# Node modules and frontend build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+package-lock.json
+frontend/package-lock.json
+
+# Documentation files (keep only README.md)
+INSTALLATION.md
+QUICKSTART.md
+API_TESTING.md
+PROJECT_SUMMARY.md
+RESUME_GUIDE.md
+project_structure.txt
+
+# Database scripts
+database/
+*.sql
